@@ -67,7 +67,7 @@ export async function generateMetadata(ctx: PostContext) {
       title: post?.name,
       description: post?.brief,
       url: `/blog/${slug}`,
-      locale: post?.lang
+      locale: post?.lang.replace("-", "_")
     }
   }
 }

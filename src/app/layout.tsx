@@ -9,20 +9,20 @@ import { AmbieProvider } from "@/providers/ambie";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter-sans" });
 
 export const metadata: Metadata = {
-  title: "Henrique Martins - Tech Lead | Full Stack Developer",
+  title: "Henrique Martins - Tech Lead & Platform Engineer",
   description:
-    "I'm a developer from Brazil to the world, with over 7 years' experience, helping developers and companies grow",
+    "Tech Lead and Platform Engineer from Brazil building GenAI products, multi-tenant platforms and identity for global customer experience.",
   openGraph: {
     type: "website",
-    locale: "en-US",
+    locale: "en_US",
     countryName: "Brazil",
-    title: "Henrique Martins",
+    title: "Henrique Martins - Tech Lead & Platform Engineer",
+    description:
+      "Building GenAI products, multi-tenant platforms and identity for global customer experience.",
     url: "https://www.ohenry.dev",
-    images: ["/me_square.png"],
-    alternateLocale: ["pt-BR"],
-    emails: ["ohenrydevopr@gmail.com"],
-    phoneNumbers: ["+55 41 99949-3522"],
+    siteName: "ohenry.dev",
   },
+  twitter: { card: "summary_large_image" },
   metadataBase: new URL("https://www.ohenry.dev"),
 };
 

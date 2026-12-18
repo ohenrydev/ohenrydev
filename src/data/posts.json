@@ -13,7 +13,7 @@
         "sections": [
           {
             "type": "paragraph",
-            "text": "Eu tenho TDAH. Já escrevi sobre isso aqui no blog, em [Procrastination and Perfecionism](/blog/procrastination-and-perfecionism-developers-biggest-enemies), e desde então uma frase me persegue em conversas, em vídeos e em comentários: “arte marcial é ótima pra quem tem TDAH”. Todo mundo diz. Quase ninguém diz de onde tirou."
+            "text": "Eu tenho TDAH. Já escrevi sobre isso aqui no blog, em [Procrastination and Perfectionism](/blog/procrastination-and-perfecionism-developers-biggest-enemies), e desde então uma frase me persegue em conversas, em vídeos e em comentários: “arte marcial é ótima pra quem tem TDAH”. Todo mundo diz. Quase ninguém diz de onde tirou."
           },
           {
             "type": "paragraph",
@@ -213,7 +213,7 @@
   },
   {
     "slug": "procrastination-and-perfecionism-developers-biggest-enemies",
-    "name": "Procrastination and Perfecionism: Developers Biggest Enemies",
+    "name": "Procrastination and Perfectionism: Developers' Biggest Enemies",
     "brief": "In this post, we'll explore my experience with ADHD and how it affects my professional life and personal projects. We'll also look at strategies for overcoming procrastination and perfectionism, and how to navigate the challenges of ADHD in software development.",
     "date": "March 30, 2025",
     "time": "8 min read",
