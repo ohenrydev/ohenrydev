@@ -30,7 +30,7 @@ I rewrote the SAP integrator, mostly because it landed on my desk. It was painfu
 
 ## Black Friday
 
-Our Black Friday peaks were around 200,000 users and about 2 million visits in a day, and the new setup handled it with room to spare. Without the EC2 fleet there was nothing to scale by hand that night, because Lambda took the load. The bill dropped too: the EC2 instances alone had cost us around R$7,000 a month, and after the move we were paying in the hundreds.
+Our Black Friday peaks were around 200,000 users and about 2 million visits in a day, and the new setup handled it with room to spare. Without the EC2 fleet there was nothing to scale by hand that night, because Lambda took the load. The bill dropped too. We had been spending about US$6,000 a month on that infrastructure, and after the move it was around R$600 a month, a cut of more than 95%.
 
 ## What we did with the time
 
