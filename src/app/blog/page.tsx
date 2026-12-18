@@ -1,15 +1,21 @@
 import Link from "next/link";
 import { ArrowRightIcon, CalendarIcon } from "lucide-react";
-import posts from "@/data/posts.json" with { type: "json" };
+import { formatDate, getAllPosts } from "@/lib/posts";
+
+export const metadata = {
+  title: "Blog - Henrique Martins",
+  description: "Notes on engineering leadership, platforms, AI in practice, careers and staying healthy while doing it.",
+};
 
 export default function Blog() {
+  const posts = getAllPosts();
   return <main className="pt-24 pb-16 px-4 sm:px-6" id="blog">
   <div className="max-w-4xl mx-auto">
     <header className="mb-12">
       <h1 className="text-3xl md:text-4xl font-bold text-olive mb-4">Blog</h1>
       <p className="text-muted-foreground max-w-2xl">
-        Thoughts, tutorials, and insights about web development, programming,
-        and technology.
+        Notes on engineering leadership, platforms, AI in practice, careers
+        and staying healthy while doing it.
       </p>
     </header>
 
@@ -25,17 +31,17 @@ export default function Blog() {
                 href={`/blog/${post.slug}`}
                 className="hover:text-olive-dark transition-colors"
               >
-                {post.name}
+                {post.title}
               </Link>
             </h2>
 
             <div className="flex items-center text-xs text-muted-foreground mb-3">
               <span className="flex items-center">
                 <CalendarIcon className="w-3 h-3 mr-1" />
-                {post.date}
+                <time dateTime={post.date}>{formatDate(post.date)}</time>
               </span>
               <span className="mx-2">•</span>
-              <span>{post.time}</span>
+              <span>{post.readingTime}</span>
             </div>
 
             <p className="text-muted-foreground text-sm mb-4">

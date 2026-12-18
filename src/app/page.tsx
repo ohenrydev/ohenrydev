@@ -9,9 +9,9 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import experience from "@/data/experience.json" with { type: "json" };
-import featured_posts from "@/data/featuring_posts.json" with { type: "json" };
 import featured_projects from "@/data/featuring_projects.json" with { type: "json" };
 import main_technologies from "@/data/main_technologies.json" with { type: "json" };
+import { getAllPosts } from "@/lib/posts";
 
 export const metadata = {
   title: "Henrique Martins - Tech Lead & Platform Engineer",
@@ -27,6 +27,7 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
 }
 
 export default function Home() {
+  const featured_posts = getAllPosts().slice(0, 3);
   return (
     <main className="pt-20 pb-16" id="home">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
@@ -225,7 +226,7 @@ export default function Home() {
                   className="p-6 border border-border rounded-lg hover:border-olive/30 transition-all hover:shadow-sm hover:-translate-y-1 duration-300"
                 >
                   <h3 className="text-xl font-medium text-olive mb-2">
-                    {post.name}
+                    {post.title}
                   </h3>
                   <p className="text-muted-foreground mb-4 text-sm">
                     {post.brief}

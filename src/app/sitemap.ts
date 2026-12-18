@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import posts from "@/data/posts.json" with { type: "json" };
+import { getAllPosts } from "@/lib/posts";
 
 const BASE_URL = "https://www.ohenry.dev";
 
@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/resume`, changeFrequency: "monthly", priority: 0.7 },
   ];
 
-  const articles: MetadataRoute.Sitemap = posts.map((post) => ({
+  const articles: MetadataRoute.Sitemap = getAllPosts().map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}`,
     lastModified: new Date(post.date),
     changeFrequency: "yearly",
