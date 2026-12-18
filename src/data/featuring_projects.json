@@ -1,31 +1,48 @@
 [
   {
-    "slug": "pneufree-ecommerce",
-    "name": "Pneufree E-commerce",
-    "brief": "E-commerce for Pneufree, one of the largest tire retailers in the LATAM.",
-    "href": "https://pneufree.com.br",
+    "slug": "tai",
+    "name": "Tai",
+    "brief": "Research-based strength training PWA for karate practitioners: personal plans, guided workouts, automatic progression and Bluetooth heart rate.",
+    "href": "https://github.com/ohenrydev/tai-showcase",
+    "live": "https://taitraining.vercel.app",
     "techs": [
-      { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
+      { "name": "React", "variant": "olive" },
       { "name": "TypeScript", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
-      { "name": "C#", "variant": "amber" },
-      { "name": "AWS Lambda", "variant": "olive" },
-      { "name": "Python", "variant": "olive" }
+      { "name": "PWA", "variant": "olive" }
     ]
   },
   {
-    "slug": "michelin-official-store",
-    "name": "Michelin Official Store",
-    "brief": "E-commerce for Michelin featured by Pneufree.com and Michelin Brasil.",
-    "href": "https://michelin.pneufree.com.br",
+    "slug": "enink",
+    "name": "Enink",
+    "brief": "Learn to read Japanese, from kana to the 2,136 jōyō kanji, with its own spaced repetition and stroke-by-stroke writing. Runs on Kindle.",
+    "href": "https://github.com/ohenrydev/enink-showcase",
+    "live": "https://enink.vercel.app",
     "techs": [
-      { "name": "React.js", "variant": "olive" },
-      { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
-      { "name": "C#", "variant": "amber" }
+      { "name": "Vanilla JS", "variant": "amber" },
+      { "name": "Zero dependencies", "variant": "olive" }
+    ]
+  },
+  {
+    "slug": "sumiho",
+    "name": "Sumiho",
+    "brief": "Multi-brand content studio in the browser: brand kits, layered templates, video cuts and Whisper captions running locally. Used by about nine small businesses.",
+    "href": "https://github.com/ohenrydev/sumiho-showcase",
+    "techs": [
+      { "name": "React", "variant": "olive" },
+      { "name": "WebCodecs", "variant": "amber" },
+      { "name": "Whisper", "variant": "olive" }
+    ]
+  },
+  {
+    "slug": "thaumaturgical",
+    "name": "Thaumaturgical",
+    "brief": "A hand-drawn lab-notebook crafting game. Pure JSON state, pure systems and hundreds of tests.",
+    "href": "https://github.com/ohenrydev/thaumaturgical-showcase",
+    "live": "https://thaumaturgical.vercel.app",
+    "techs": [
+      { "name": "Preact", "variant": "amber" },
+      { "name": "TypeScript", "variant": "olive" },
+      { "name": "rough.js", "variant": "amber" }
     ]
   }
 ]

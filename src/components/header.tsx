@@ -25,7 +25,7 @@ export function Header() {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 w-full z-10 transition-all duration-300",
+        "fixed top-0 left-0 w-full z-10 transition-all duration-300 print:hidden",
         scrolled
           ? "bg-background/95 backdrop-blur-sm shadow-sm"
           : "bg-transparent"
@@ -52,6 +52,9 @@ export function Header() {
             </Link>
             <Link href="/blog" className={`nav-link ${isActive("/blog")}`}>
               Blog
+            </Link>
+            <Link href="/resume" className={`nav-link ${isActive("/resume")}`}>
+              Resume
             </Link>
           </nav>
 
@@ -108,6 +111,13 @@ export function Header() {
               onClick={() => setOpen(false)}
             >
               Blog
+            </Link>
+            <Link
+              href="/resume"
+              className={`py-2 text-olive ${isActive("/resume")}`}
+              onClick={() => setOpen(false)}
+            >
+              Resume
             </Link>
           </nav>
         </div>

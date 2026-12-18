@@ -1,0 +1,8 @@
+allowBuilds:
+  sharp: true
+
+# Next pins an old postcss (build-time only); force patched versions.
+overrides:
+  "next>postcss": ^8.5.23
+  "nanoid@<3.3.18": ^3.3.18
+  "source-map-js@<1.2.2": ^1.2.2

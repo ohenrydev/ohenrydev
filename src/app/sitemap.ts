@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE_URL, changeFrequency: "monthly", priority: 1 },
     { url: `${BASE_URL}/blog`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/projects`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${BASE_URL}/resume`, changeFrequency: "monthly", priority: 0.7 },
   ];
 
   const articles: MetadataRoute.Sitemap = posts.map((post) => ({

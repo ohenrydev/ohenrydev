@@ -1,8 +1,80 @@
 [
   {
+    "slug": "tai",
+    "group": "side",
+    "title": "Tai",
+    "description": "Research-based strength training PWA for karate practitioners. Personal plans for gym, home or park, guided workouts, automatic progression and Bluetooth heart rate. No account; data stays on the phone.",
+    "techs": [
+      { "name": "React 19", "variant": "olive" },
+      { "name": "TypeScript", "variant": "amber" },
+      { "name": "Zustand", "variant": "olive" },
+      { "name": "Vite PWA", "variant": "amber" },
+      { "name": "Vitest", "variant": "olive" }
+    ],
+    "repo": "https://github.com/ohenrydev/tai-showcase",
+    "link": "https://taitraining.vercel.app",
+    "nda": false
+  },
+  {
+    "slug": "enink",
+    "group": "side",
+    "title": "Enink",
+    "description": "Learn to read Japanese, from kana to the 2,136 jōyō kanji. Its own spaced repetition, stroke-by-stroke writing and public-domain classics with furigana only on new kanji. Runs on Kindle browsers.",
+    "techs": [
+      { "name": "Vanilla JS", "variant": "amber" },
+      { "name": "Zero dependencies", "variant": "olive" },
+      { "name": "E-ink first", "variant": "amber" }
+    ],
+    "repo": "https://github.com/ohenrydev/enink-showcase",
+    "link": "https://enink.vercel.app",
+    "nda": false
+  },
+  {
+    "slug": "sumiho",
+    "group": "side",
+    "title": "Sumiho",
+    "description": "Multi-brand content studio in the browser: brand kits, layered templates, video cuts, Whisper captions running locally and export per social network. Used by about nine small businesses.",
+    "techs": [
+      { "name": "React", "variant": "olive" },
+      { "name": "WebCodecs", "variant": "amber" },
+      { "name": "transformers.js", "variant": "olive" },
+      { "name": "Claude API", "variant": "amber" }
+    ],
+    "repo": "https://github.com/ohenrydev/sumiho-showcase",
+    "nda": false
+  },
+  {
+    "slug": "thaumaturgical",
+    "group": "side",
+    "title": "Thaumaturgical",
+    "description": "A hand-drawn lab-notebook crafting game where minigames become stations you build up. Pure JSON state, pure systems, hundreds of tests, installable offline.",
+    "techs": [
+      { "name": "Preact signals", "variant": "amber" },
+      { "name": "TypeScript", "variant": "olive" },
+      { "name": "rough.js", "variant": "amber" }
+    ],
+    "repo": "https://github.com/ohenrydev/thaumaturgical-showcase",
+    "link": "https://thaumaturgical.vercel.app",
+    "nda": false
+  },
+  {
+    "slug": "mimica-ai",
+    "group": "side",
+    "title": "Mímica Aí",
+    "description": "A charades party game on a single phone: 770 cards in 11 categories, teams or free-for-all, works offline. Interface in Brazilian Portuguese.",
+    "techs": [
+      { "name": "Vite", "variant": "olive" },
+      { "name": "PWA", "variant": "amber" },
+      { "name": "Playwright", "variant": "olive" }
+    ],
+    "link": "https://mimica-ai.vercel.app",
+    "nda": false
+  },
+  {
     "slug": "ohenrydev-website",
+    "group": "side",
     "title": "This website",
-    "description": "My fingerprint in the web",
+    "description": "My site and blog, with generated Open Graph images in the site's own visual identity.",
     "techs": [
       { "name": "Next.js", "variant": "amber" },
       { "name": "Tailwind CSS", "variant": "olive" },
@@ -13,184 +85,78 @@
     "nda": false
   },
   {
-    "slug": "just-draw",
-    "title": "Just Draw",
-    "description": "A minimalistic drawing app",
-    "techs": [
-      { "name": "HTML", "variant": "olive" },
-      { "name": "CSS", "variant": "amber" },
-      { "name": "JavaScript", "variant": "olive" },
-      { "name": "Streams", "variant": "amber" },
-      { "name": "Canvas", "variant": "olive" }
-    ],
-
-    "repo": "https://github.com/ohenrydev/just-draw",
-    "link": "https://justdraw.vercel.app/",
-    "nda": false
-  },
-  {
-    "slug": "cx-chatbot",
-    "title": "CX Chatbot",
-    "description": "A chatbot powered by LLMs, that analyzes the transcription of customer calls to provide insights",
+    "slug": "advanced-insights",
+    "group": "work",
+    "title": "GenAI quality monitoring for contact centers",
+    "description": "Built ~60% of Atento's Advanced Insights, including the whole front end. It evaluates calls and chats with LLMs (sentiment, topics, summaries, PII redaction, custom metrics in plain language) for ~70k users in 10 countries.",
     "techs": [
       { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" },
-      { "name": "Node.js", "variant": "olive" },
-      { "name": "Python", "variant": "amber" },
-      { "name": "Pydantic", "variant": "olive" },
+      { "name": "Python", "variant": "olive" },
       { "name": "FastAPI", "variant": "amber" },
-      { "name": "OpenAI", "variant": "olive" }
+      { "name": "Azure OpenAI", "variant": "olive" }
     ],
     "nda": true
   },
   {
-    "slug": "smart-recruiting-system",
-    "title": "Smart Recruiting System",
-    "description": "An plataform to analyze talents in the gupy.io hiring database, and ca create customized CX Tests and more",
+    "slug": "atento-platform",
+    "group": "work",
+    "title": "Identity and multi-tenant platform",
+    "description": "Federated IAM (SAML, OAuth/OIDC, local accounts) and a multi-region tenant manager that provisions resources and DNS from a few forms. New-client go-live went from ~3 months to ~3 weeks.",
+    "techs": [
+      { "name": "IAM", "variant": "olive" },
+      { "name": "Kubernetes", "variant": "amber" },
+      { "name": "Argo CD", "variant": "olive" },
+      { "name": "Terraform", "variant": "amber" }
+    ],
+    "nda": true
+  },
+  {
+    "slug": "iae",
+    "group": "work",
+    "title": "Autonomous pentest agent",
+    "description": "An agent that runs recon, validation, controlled exploitation and post-mortems, with every action going through approved scripts under YAML policies. Found 6x more critical issues than on-demand pentests.",
+    "techs": [
+      { "name": "LLM agents", "variant": "amber" },
+      { "name": "Playwright", "variant": "olive" },
+      { "name": "Python", "variant": "amber" }
+    ],
+    "nda": true
+  },
+  {
+    "slug": "white-label-ecommerce",
+    "group": "work",
+    "title": "White-label tire e-commerce",
+    "description": "The platform behind the official Michelin, XBRI and LingLong stores in Brazil, later rolled out to Pneufree itself. Held Black Friday peaks of ~200k users and ~2M visits in a day.",
     "techs": [
       { "name": "Next.js", "variant": "amber" },
-      { "name": "C#", "variant": "olive" },
-      { "name": "Python", "variant": "amber" },
-      { "name": "FastAPI", "variant": "olive" },
-      { "name": "Vue.js", "variant": "amber" },
-      { "name": "PostgreSQL", "variant": "olive" }
-    ],
-    "nda": true
-  },
-  {
-    "slug": "design-system-and-ui-kit",
-    "title": "Design System and UI Kit",
-    "description": "A design system and UI for a company, made using Figma, Radix UI and Tailwind CSS(For React.js) and Web Components(For Others Frameworks)",
-    "techs": [
-      { "name": "Figma", "variant": "olive" },
-      { "name": "Radix UI", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "Web Components", "variant": "amber" },
-      { "name": "Jest", "variant": "olive" },
-      { "name": "Cypress", "variant": "amber" },
-      { "name": "TypeScript", "variant": "olive" },
-      { "name": "JSDocs", "variant": "amber" },
-      { "name": "Storybook", "variant": "olive" }
-    ],
-    "nda": true
-  },
-  {
-    "slug": "anti-fraud-system",
-    "title": "Anti-Fraud System",
-    "description": "An anti-fraud system that analyzes credit card transactions, email history on the web, behavior on the chekout flow and more",
-    "techs": [
-      { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" },
-      { "name": "Node.js", "variant": "olive" },
-      { "name": "Python", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
+      { "name": "C#/.NET", "variant": "olive" },
       { "name": "AWS Lambda", "variant": "amber" },
-      { "name": "C#", "variant": "olive" }
-    ],
-    "nda": true
-  },
-  {
-    "slug": "pneufree-ecommerce",
-    "title": "Pneufree E-commerce",
-    "description": "An e-commerce store for Pneufree.com, one of the largest tire retailers in the LATAM",
-    "techs": [
-      { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
-      { "name": "C#", "variant": "amber" },
-      { "name": "AWS Lambda", "variant": "olive" },
-      { "name": "Python", "variant": "olive" }
-    ],
-    "link": "https://pneufree.com.br",
-    "nda": false
-  },
-  {
-    "slug": "xbri-ecommerce",
-    "title": "XBRI Tire Store",
-    "description": "An e-commerce store for XBRI Brasil in partnership with the Pneufree.com e-commerce platform",
-    "techs": [
-      { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" },
-      { "name": "Node.js", "variant": "olive" },
-      { "name": "Python", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
-      { "name": "C#", "variant": "amber" }
+      { "name": "MongoDB Atlas Search", "variant": "olive" }
     ],
     "link": "https://xbri.com.br",
     "nda": false
   },
   {
-    "slug": "michelin-ecommerce",
-    "title": "Michelin Tire Store",
-    "description": "An e-commerce store for Michelin Brasil in partnership with the Pneufree.com e-commerce platform",
+    "slug": "anti-fraud-system",
+    "group": "work",
+    "title": "Antifraud engine",
+    "description": "Built with the fraud analyst on top of Konduto and EmailAge: history, blocklists and behavior rules for card and bank-slip payments. The fraud rate fell from 2.3% to around 1%.",
     "techs": [
-      { "name": "Next.js", "variant": "amber" },
-      { "name": "Tailwind CSS", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" },
-      { "name": "Node.js", "variant": "olive" },
-      { "name": "Python", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
-      { "name": "C#", "variant": "amber" }
-    ],
-    "link": "https://michelin.pneufree.com.br",
-    "nda": false
-  },
-  {
-    "slug": "pendency-scan",
-    "title": "Pendency Scan",
-    "description": "A rust and Tauri app that allows you to scan excel files from diferent sources and track divergences, generate heat maps and more",
-    "techs": [
-      { "name": "Rust", "variant": "olive" },
-      { "name": "Tauri", "variant": "amber" },
-      { "name": "React.js", "variant": "olive" },
-      { "name": "TypeScript", "variant": "amber" }
+      { "name": "C#", "variant": "olive" },
+      { "name": "AWS Lambda", "variant": "amber" },
+      { "name": "MongoDB", "variant": "olive" }
     ],
     "nda": true
   },
   {
-    "slug": "balls-attack",
-    "title": "Balls Attack",
-    "description": "A minimal game to  study physics, Math, and Geometry inside Javascript",
+    "slug": "pendency-scan",
+    "group": "work",
+    "title": "Pendency Scan",
+    "description": "A desktop tool that cross-checks billing systems and spreadsheets to find unbilled items. A retroactive audit at a medical clinic raised recovered billing by ~130%.",
     "techs": [
-      { "name": "HTML", "variant": "olive" },
-      { "name": "CSS", "variant": "amber" },
-      { "name": "JavaScript", "variant": "olive" }
-    ],
-    "repo": "https://github.com/ohenrydev/balls",
-    "nda": false
-  },
-  {
-    "slug": "just-notes",
-    "title": "Min Notes",
-    "description": "A minimalistic note taking app, that saves your notes in your browser cache",
-    "techs": [
-      { "name": "HTML", "variant": "olive" },
-      { "name": "CSS", "variant": "amber" },
-      { "name": "JavaScript", "variant": "olive" }
-    ],
-    "repo": "https://github.com/ohenrydev/just-notes",
-    "link": "https://minnotes.vercel.app/",
-    "nda": false
-  },
-  {
-    "slug": "sales-bi",
-    "title": "Sales BI",
-    "description": "An plataform to analyze sales data from all sources in the company, with dashboards and reports, and real-time analytics",
-    "techs": [
-      { "name": "Windows Forms", "variant": "olive" },
-      { "name": "SQL Server", "variant": "amber" },
       { "name": "C#", "variant": "olive" },
-      { "name": "AWS Lambda", "variant": "amber" },
-      { "name": "Python", "variant": "olive" },
-      { "name": "Redis", "variant": "amber" },
-      { "name": "MongoDB", "variant": "olive" },
-      { "name": "PostgreSQL", "variant": "amber" },
-      { "name": "Senior ERP", "variant": "olive" },
-      { "name": "SAP B1", "variant": "amber" }
+      { "name": "WinForms", "variant": "amber" },
+      { "name": "Python", "variant": "olive" }
     ],
     "nda": true
   }

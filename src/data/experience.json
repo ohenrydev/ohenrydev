@@ -1,0 +1,86 @@
+[
+  {
+    "company": "Atento",
+    "location": "Remote · global team (US, Brazil, Mexico, Guatemala, Chile, Peru, Spain)",
+    "roles": [
+      {
+        "title": "Tech Lead & Platform Engineer",
+        "period": "Mar 2025 – Present",
+        "highlights": [
+          "Lead ~9 front-end and QA engineers in a ~40-engineer team building GenAI products for customer experience.",
+          "Designed Atento Auth, a federated IAM platform (SAML, OAuth/OIDC, local accounts) with a scoped user-directory API.",
+          "Built Atento Biome, a multi-region tenant manager. With Atento Auth, new-client go-live dropped from ~3 months to ~3 weeks.",
+          "Created IAE, an autonomous, policy-guarded pentest agent that found 6x more critical issues than on-demand pentests and helped cut open findings by ~95%.",
+          "Designed the AKS deployment architecture for the in-house call transcription pipeline: 1M+ recordings a month across 9 Latin American operations.",
+          "Feature flags (Toggle), LLM cost allocation per client (Costs) and Atento Docs. Shipped to AKS with Argo CD and Terraform."
+        ]
+      },
+      {
+        "title": "Senior Full-Stack Developer",
+        "period": "Oct 2024 – Mar 2025",
+        "highlights": [
+          "Built ~60% of Advanced Insights, the GenAI quality-monitoring platform that replaced Nexidia: ~70k users in 10 countries, 87% of 13M+ quality monitorings automated.",
+          "Front end of Knowledge Assistant (RAG), now part of Agent Assist, running on 2,000+ agent workstations.",
+          "Created the Atento UI Kit (Radix + Tailwind CSS) and migrated legacy ASP.NET apps to React and Next.js."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Amaris Consulting",
+    "location": "Remote · Belgium-based consultancy",
+    "roles": [
+      {
+        "title": "Senior Full-Stack Developer",
+        "period": "Jan 2024 – Oct 2024",
+        "highlights": [
+          "Modernized a client's Power Apps tooling into a web and mobile app (Python back end, React Native front end).",
+          "Built React and Next.js platforms and integration services for international clients."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Pneufree.com",
+    "location": "Curitiba, Brazil",
+    "roles": [
+      {
+        "title": "Senior Full-Stack Developer (Tech Lead)",
+        "period": "Jan 2023 – Jan 2024",
+        "highlights": [
+          "Built the antifraud engine with the fraud analyst: fraud rate from 2.3% to ~1%.",
+          "Moved the platform from microservices to a modular monolith with queues; Airflow and Pentaho pipelines for SAP Business One and Senior ERP.",
+          "Sales BI with competitor price scraping, and a warehouse system with a 3D stock map."
+        ]
+      },
+      {
+        "title": "Full-Stack Developer",
+        "period": "Apr 2022 – Jan 2023",
+        "highlights": [
+          "Built the white-label e-commerce platform behind the official Michelin, XBRI and LingLong tire stores in Brazil.",
+          "Handled Black Friday peaks of ~200k users and ~2M visits in a day; free-text search with Atlas Search (+3 p.p. search conversion)."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Earlier",
+    "location": "Curitiba, Brazil",
+    "roles": [
+      {
+        "title": "Loucos por Trade · Agrotis · Freelance · Frontall Group",
+        "period": "2019 – 2022",
+        "highlights": [
+          "Full-stack work across fintech dashboards, agribusiness software, client sites and internal HR systems."
+        ]
+      },
+      {
+        "title": "Brazilian Army · Full-Stack Developer",
+        "period": "2018 – 2019",
+        "highlights": [
+          "Worked on SERMIL, Brazil's online military enlistment system. My first job in tech."
+        ]
+      }
+    ]
+  }
+]
