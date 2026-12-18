@@ -19,7 +19,7 @@ Most of my code lives in private repos. Each project below has a public showcase
 | | |
 |---|---|
 | **[Tai](https://github.com/ohenrydev/tai-showcase)**<br>Research-based strength training PWA for karate practitioners. Personal plans, guided workouts, automatic progression, Bluetooth heart rate.<br>[Live](https://taitraining.vercel.app) · React 19, TypeScript, Zustand, Vite PWA | **[Enink](https://github.com/ohenrydev/enink-showcase)**<br>Learn to read Japanese, from kana to the 2,136 jōyō kanji, with its own spaced repetition and stroke-by-stroke writing. Runs on Kindle.<br>[Live](https://enink.vercel.app) · Vanilla JS, zero dependencies |
-| **[Sumiho](https://github.com/ohenrydev/sumiho-showcase)**<br>Multi-brand content studio in the browser: brand kits, layered templates, video cuts and Whisper captions running locally. Used by small dojos and clinics.<br>React, WebCodecs, transformers.js | **[Thaumaturgical](https://github.com/ohenrydev/thaumaturgical-showcase)**<br>A hand-drawn lab-notebook crafting game. Pure JSON state, pure systems, hundreds of tests.<br>[Live](https://thaumathurgical.vercel.app) · Preact signals, TypeScript, rough.js |
+| **[Sumiho](https://github.com/ohenrydev/sumiho-showcase)**<br>Multi-brand content studio in the browser: brand kits, layered templates, video cuts and Whisper captions running locally. Used by about nine small businesses.<br>React, WebCodecs, transformers.js | **[Thaumaturgical](https://github.com/ohenrydev/thaumaturgical-showcase)**<br>A hand-drawn lab-notebook crafting game. Pure JSON state, pure systems, hundreds of tests.<br>[Live](https://thaumaturgical.vercel.app) · Preact signals, TypeScript, rough.js |
 
 ### Stack I reach for
 
