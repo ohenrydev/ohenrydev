@@ -1,70 +1,32 @@
-<h1>Hi 👋, I'm Henrique(ohenrydev)</h1>
-<h3>A Full Stack Developer from Brazil to the world</h3>
-<p>
-    <img src="https://komarev.com/ghpvc/?username=ohenrydev&label=Views&color=181218&style=flat" alt="ohenrydev" />
-</p>
-<table>
-    <tr>
-        <td>
-            <br />
-            <ul>
-                <li>🔭 I'm currently working on several projects through <a href="https://atento.com/en">Atento</a>
-                </li>
-                <br />
-                <li>🌱 I'm currently learning automated testing and functional programming</li>
-                <br />
-                <li>🤝 I'm looking for help to expand my network and generate content for the new generation of Devs</li>
-                <br />
-                <li>👨‍💻 All of my projects are available at my <a href="https://ohenry.dev/projects">Projects Page</a>
-                </li>
-                <br />
-                <li>📝 I regularly write articles on my <a href="https://ohenry.dev/blog">Blog</a>
-                </li>
-                <br />
-                <li>💬 Ask me about anything and we'll find out the answer together</li>
-                <br />
-                <li>📫 How to reach me: <a href="mailto:ohenrydevopr@gmail.com">ohenrydevopr@gmail.com</a>
-                </li>
-                <br />
-                <li>📄 Know about my experiences in my <a href="https://ohenry.dev">Website</a>
-                </li>
-                <br />
-                <li>⚡ You know those old kungfu movies where they fly through bamboo forests and do stunts as if gravity were optional? I love those movies!</li>
-            </ul>
-            <br />
-        </td>
-    </tr>
-</table>
-<table>
-    <tr>
-        <td>
-            <h2>My most used technologies</h2>
-            <img src="https://img.shields.io/badge/-react-blue?style=for-the-badge&logo=react&logoColor=white" />
-            <img src="https://img.shields.io/badge/-nextjs-black?style=for-the-badge&logo=next.js&logoColor=white" />
-            <img src="https://img.shields.io/badge/-tailwindcss-blue?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-            <img src="https://img.shields.io/badge/-typescript-blue?style=for-the-badge&logo=typescript&logoColor=white" />
-            <img src="https://img.shields.io/badge/-mongodb-green?style=for-the-badge&logo=mongodb&logoColor=white" />
-            <img src="https://img.shields.io/badge/-nodejs-green?style=for-the-badge&logo=node.js&logoColor=white" />
-            <img src="https://img.shields.io/badge/-nestjs-red?style=for-the-badge&logo=nestjs&logoColor=white" />
-            <img src="https://img.shields.io/badge/-postgresql-blue?style=for-the-badge&logo=postgresql&logoColor=white" />
-            <img src="https://img.shields.io/badge/-python-blue?style=for-the-badge&logo=python&logoColor=white" />
-            <img src="https://img.shields.io/badge/-csharp-purple?style=for-the-badge&logo=csharp&logoColor=white" />
-        </td>
-        <td>
-            <h2>Tools that I use</h2>
-            <img src="https://img.shields.io/badge/-vercel-black?style=for-the-badge&logo=vercel&logoColor=white" />
-            <img src="https://img.shields.io/badge/-aws-orange?style=for-the-badge&logo=awslambda&logoColor=white" />
-            <img src="https://img.shields.io/badge/-azure-blue?style=for-the-badge&logo=azuredevops&logoColor=white" />
-            <img src="https://img.shields.io/badge/-vscode-blue?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-            <img src="https://img.shields.io/badge/-git-black?style=for-the-badge&logo=git&logoColor=white" />
-            <img src="https://img.shields.io/badge/-github-blue?style=for-the-badge&logo=github&logoColor=white" />
-        </td>
-    </tr>
-</table>
-<table align="center">
-    <tr>
-        <td>
-            <img src="https://github.com/ohenrydev/ohenrydev/blob/output/github-contribution-grid-snake-dark.svg" />
-        </td>
-    </tr>
-</table>
+<h1>Hi, I'm Henrique 👋</h1>
+
+**Tech Lead & Platform Engineer** from Curitiba, Brazil. I build GenAI products for global customer experience, plus the platform pieces they stand on: identity, multi-tenancy, feature flags, LLM cost tracking and Kubernetes.
+
+[ohenry.dev](https://ohenry.dev) · [LinkedIn](https://www.linkedin.com/in/ohenrydev) · [Blog](https://ohenry.dev/blog)
+
+---
+
+### What I'm doing now
+
+- Leading front-end and QA engineering at **Atento Digital**, a team of ~40 engineers building GenAI products used by ~70,000 people in 10 countries.
+- Owning the shared platform: federated IAM (SAML, OAuth/OIDC), a multi-region tenant manager that cut new-client go-live from ~3 months to ~3 weeks, feature flags and LLM cost allocation, all shipped to AKS with Argo CD and Terraform.
+- Building an autonomous, policy-guarded pentest agent that found 6x more critical issues than our on-demand pentests.
+
+### Side projects
+
+Most of my code lives in private repos. Each project below has a public showcase with the story, how it was built and screenshots. Feature requests and bug reports are welcome in their Issues.
+
+| | |
+|---|---|
+| **[Tai](https://github.com/ohenrydev/tai-showcase)**<br>Research-based strength training PWA for karate practitioners. Personal plans, guided workouts, automatic progression, Bluetooth heart rate.<br>[Live](https://taitraining.vercel.app) · React 19, TypeScript, Zustand, Vite PWA | **[Enink](https://github.com/ohenrydev/enink-showcase)**<br>Learn to read Japanese, from kana to the 2,136 jōyō kanji, with its own spaced repetition and stroke-by-stroke writing. Runs on Kindle.<br>[Live](https://enink.vercel.app) · Vanilla JS, zero dependencies |
+| **[Sumiho](https://github.com/ohenrydev/sumiho-showcase)**<br>Multi-brand content studio in the browser: brand kits, layered templates, video cuts and Whisper captions running locally. Used by small dojos and clinics.<br>React, WebCodecs, transformers.js | **[Thaumaturgical](https://github.com/ohenrydev/thaumaturgical-showcase)**<br>A hand-drawn lab-notebook crafting game. Pure JSON state, pure systems, hundreds of tests.<br>[Live](https://thaumathurgical.vercel.app) · Preact signals, TypeScript, rough.js |
+
+### Stack I reach for
+
+React · Next.js · TypeScript · Node.js · Python · FastAPI · C#/.NET · Azure (AKS, AI Foundry) · LiteLLM · Kubernetes · Argo CD · Terraform · Playwright · MongoDB · PostgreSQL
+
+### How I work
+
+I'm at my best on new, messy problems. I stay hands-on where it matters: architecture, code review and the bug nobody else can find. I use AI every day, and I believe knowing when the agent got it wrong matters more than ever.
+
+Off the keyboard: Goju-ryu karate and old kung fu movies where gravity is optional.
